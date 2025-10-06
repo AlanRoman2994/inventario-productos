@@ -10,8 +10,7 @@ import Footer from "./components/Footer";
 // Importación de páginas
 import Home from "./pages/Home";
 import ProductDetail from "./pages/ProductDetail";
-import ProductFormPage from "./pages/ProductForm";
-
+import ProductFrom from "./pages/ProductFrom";
 function App() {
   return (
     <Router>
@@ -23,8 +22,8 @@ function App() {
         <main className="flex-grow-1">
           <Routes>
             <Route path="/" element={<Home />} />
-            <Route path="/crear" element={<ProductFormPage />} />
-            <Route path="/editar/:id" element={<ProductFormPage />} />
+            <Route path="/crear" element={<ProductFrom/>} />
+            <Route path="/editar/:id" element={<ProductFrom/>} />
             <Route path="/detalle/:id" element={<ProductDetail />} />
           </Routes>
         </main>
