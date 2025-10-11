@@ -1,13 +1,14 @@
 import 'bootstrap/dist/css/bootstrap.min.css';
 import './App.css';
+import './styles/custom.css';
 
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 
-// Importación de componentes
+
 import AppNavbar from "./components/Navbar";
 import Footer from "./components/Footer";
 
-// Importación de páginas
+
 import Home from "./pages/Home";
 import ProductDetail from "./pages/ProductDetail";
 import ProductFrom from "./pages/ProductFrom";
@@ -34,5 +35,6 @@ function App() {
     </Router>
   );
 }
+
 
 export default App;

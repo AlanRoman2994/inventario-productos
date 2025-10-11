@@ -1,0 +1,28 @@
+.btn-primary {
+  background-color: #06c84a !important;
+  border-color: #06c84a !important;
+}
+
+.form-control {
+  border-radius: 10px !important;
+}
+.card, form {
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.card:hover, form:hover {
+  transform: translateY(-3px);
+}
+.btn-primary {
+  background: linear-gradient(90deg, #007bff, #00b4d8);
+  border: none;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(90deg, #00b4d8, #007bff);
+  transform: scale(1.05);
+}

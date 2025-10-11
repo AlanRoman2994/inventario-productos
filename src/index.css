@@ -11,3 +11,7 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+body {
+  background: linear-gradient(to bottom right, #e3f2fd, #bbdefb);
+  font-family: 'Poppins', sans-serif;
+}
